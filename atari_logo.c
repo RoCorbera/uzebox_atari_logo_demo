@@ -190,6 +190,14 @@ int main(void) {
 	DrawAtariLogo();
 	UpdateRainbowPalette(0, false);
 
+	/* Enable 192-line NTSC scanout during VBLANK so the first active frame is
+	 * well-formed on any real hardware.
+	 * Wait on GetVsyncCounter() because SYNC_FLAG_VSYNC is only set by
+	 * sfa2_frame_end (skipped while render_lines_count == 0). */
+	{
+		u16 v = GetVsyncCounter();
+		while (GetVsyncCounter() == v) {}
+	}
 	SetRenderingParameters(FIRST_RENDER_LINE, FRAME_LINES);
 
 	u8 phase = 0;
