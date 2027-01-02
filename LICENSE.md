@@ -10,7 +10,7 @@ This repository builds a **Uzebox** `.uze` ROM: AVR firmware that links the offi
 
 | Component | Location | License | Notes |
 | --- | --- | --- | --- |
-| Uzebox kernel | External [`Uzebox/uzebox`](https://github.com/Uzebox/uzebox) `kernel/` | **GPL-3.0-or-later** | Julian Skidmore et al. |
+| Uzebox kernel | External [`Uzebox/uzebox`](https://github.com/Uzebox/uzebox) `kernel/` | **GPL-3.0-or-later** | Alec Bourque et al. |
 | Custom video mode | `video_mode_160x192/` | **GPL-3.0-or-later** | Derivative of Barbarian **`sfa2`** ([`weber21w/Barbarian`](https://github.com/weber21w/Barbarian)) by Lee Weber; see [`video_mode_160x192/README.md`](video_mode_160x192/README.md) |
 | Demo source code | `atari_logo.c`, `atari_logo_art.h`, `default/Makefile` | **GPL-3.0-or-later** | Rodrigo Corbera (<rocorbera@gmail.com>) |
 | Full license text | [`COPYING`](COPYING) | **GPL-3.0** | Verbatim GNU General Public License v3 |
